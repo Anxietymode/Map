@@ -1,0 +1,86 @@
+.testimonials-block {
+  background-color: #fdf4ff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.testimonials-main-heading {
+  color: #8a2be2;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 48px;
+}
+
+.user-feedback-card {
+  background-color: #ffffff;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(138, 43, 226, 0.04);
+}
+
+.user-feedback-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #0f172a;
+}
+
+.user-feedback-text {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.user-feedback-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.user-feedback-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-feedback-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.profile-name {
+  font-weight: 700;
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.profile-position {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 768px) {
+  .testimonials-block {
+    padding: 60px 16px;
+  }
+  .testimonials-main-heading {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+  .user-feedback-card {
+    padding: 24px;
+  }
+  .user-feedback-title {
+    font-size: 20px;
+  }
+  .user-feedback-text {
+    font-size: 15px;
+  }
+}

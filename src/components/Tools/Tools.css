@@ -1,0 +1,76 @@
+.tools-grid-section {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ffffff;
+}
+
+.tools-grid-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #8a2be2;
+  margin-bottom: 14px;
+}
+
+.tools-grid-subtitle {
+  color: #64748b;
+  max-width: 720px;
+  margin: 0 auto 64px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.tools-layout-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.single-tool-card {
+  text-align: left;
+  padding: 8px;
+}
+
+.single-tool-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.single-tool-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.single-tool-text {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Сетка для планшетов */
+@media (max-width: 992px) {
+  .tools-grid-title {
+    font-size: 34px;
+  }
+  .tools-layout-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+/* Сетка для мобилок */
+@media (max-width: 640px) {
+  .tools-grid-section {
+    padding: 60px 16px;
+  }
+  .tools-grid-title {
+    font-size: 28px;
+  }
+  .tools-layout-wrapper {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

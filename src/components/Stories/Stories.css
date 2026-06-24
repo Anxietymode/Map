@@ -1,0 +1,120 @@
+.stories-section {
+  text-align: center;
+  padding: 90px 20px;
+  background-color: #ffffff;
+}
+
+.stories-main-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #8a2be2;
+  margin-bottom: 12px;
+}
+
+.stories-sub-title {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 48px;
+}
+
+.stories-carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.stories-cards-flex {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.story-card-item {
+  width: 240px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  text-align: left;
+  border: 1px solid #f1f5f9;
+}
+
+.story-card-img-holder {
+  height: 200px;
+}
+
+.story-card-picture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-card-content {
+  padding: 20px;
+}
+
+.story-card-content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.story-card-content p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.carousel-btn {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: background 0.2s;
+}
+
+.carousel-btn:hover {
+  background: #f8fafc;
+}
+
+/* Сетка для планшетов */
+@media (max-width: 1150px) {
+  .stories-cards-flex {
+    flex-wrap: wrap;
+    max-width: 600px;
+  }
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 650px) {
+  .stories-section {
+    padding: 60px 16px;
+  }
+  .stories-main-title {
+    font-size: 28px;
+  }
+  .carousel-btn {
+    display: none;
+  }
+  .stories-cards-flex {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .story-card-item {
+    width: 100%;
+    max-width: 320px;
+  }
+}
